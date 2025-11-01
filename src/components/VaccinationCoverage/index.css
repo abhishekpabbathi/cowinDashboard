@@ -1,12 +1,22 @@
-/* Write your CSS here */
 .coverege-card-container {
   background-color: #1c1c2b;
-  padding: 10px;
-  margin-bottom: 10px;
+  border-top-left-radius: 10px; /* ✅ Rounded top corners */
+  border-top-right-radius: 10px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  padding: 25px;
+  margin: 20px auto;
+  width: 70vw;
+  height: 400px; /* ✅ Matches chart height visually */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
+
 .coverege-card-heading {
-  color: #cbd5e1;
-  font-size: 28px;
-  font-weight: 600;
+  font-size: 30px;
   font-family: 'Roboto';
+  font-weight: 500;
+  margin-bottom: 15px;
+  color: #cbd5e1;
 }
